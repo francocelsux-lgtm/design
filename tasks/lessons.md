@@ -1,5 +1,7 @@
 # Lessons — Celsux 360 Design Repo
 
+> Lecciones del pipeline de **Claude Code** (`generate_pdf.py`, branches, estructura del repo). No confundir con `/LESSONS.md`, que es de Claude Design.
+
 Aprendizajes acumulados por sesión. Actualizar después de cada corrección.
 
 <!-- Formato:

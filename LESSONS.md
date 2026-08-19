@@ -1,5 +1,7 @@
 # Lessons — Celsux 360 Design System
 
+> Lecciones de las sesiones de **Claude Design** (generación de piezas). No confundir con `tasks/lessons.md`, que es del pipeline de Claude Code.
+
 Aprendizajes acumulados. Leer antes de generar cualquier pieza nueva.
 Actualizar esta lista después de cada corrección que el usuario haga sobre un output.
 
